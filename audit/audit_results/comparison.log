@@ -1,0 +1,53 @@
+reviews 20 5 starts
+       block    11.574 ms  Vendi  16.1712  calls    2449  mean overlap 20.00/20
+      screen     8.441 ms  Vendi  16.1712  calls      21  mean overlap 20.00/20
+      linear     5.951 ms  Vendi  16.1712  calls      39  mean overlap 20.00/20
+  stochastic     8.968 ms  Vendi  15.7230  calls    1039  mean overlap 8.80/20
+      order2     2.932 ms  Vendi  16.1502  calls       0  mean overlap 15.60/20
+      random     0.090 ms  Vendi  12.0580  calls       0  mean overlap 1.60/20
+reviews 50 5 starts
+       block    52.811 ms  Vendi  31.9068  calls    3939  mean overlap 50.00/50
+      screen    31.675 ms  Vendi  31.9068  calls      58  mean overlap 50.00/50
+      linear    27.505 ms  Vendi  31.9068  calls     242  mean overlap 50.00/50
+  stochastic    33.922 ms  Vendi  30.7653  calls    1157  mean overlap 30.60/50
+      order2     7.203 ms  Vendi  31.6649  calls       0  mean overlap 41.60/50
+      random     0.137 ms  Vendi  21.4939  calls       0  mean overlap 5.00/50
+reviews 100 5 starts
+       block   231.882 ms  Vendi  47.5663  calls    5584  mean overlap 100.00/100
+      screen   140.453 ms  Vendi  47.5663  calls     160  mean overlap 100.00/100
+      linear   167.439 ms  Vendi  47.5663  calls     961  mean overlap 100.00/100
+  stochastic   132.672 ms  Vendi  46.0662  calls    1219  mean overlap 67.00/100
+      order2    15.731 ms  Vendi  46.5195  calls       0  mean overlap 78.20/100
+      random     0.216 ms  Vendi  30.8972  calls       0  mean overlap 13.60/100
+digits 50 5 starts
+       block    99.956 ms  Vendi   7.2461  calls   11878  mean overlap 50.00/50
+      screen    34.306 ms  Vendi   7.2461  calls     141  mean overlap 50.00/50
+      linear    94.975 ms  Vendi   7.2461  calls    5219  mean overlap 50.00/50
+  stochastic    42.079 ms  Vendi   6.8379  calls    2946  mean overlap 24.40/50
+      order2     0.921 ms  Vendi   7.0019  calls       0  mean overlap 32.20/50
+      random     0.078 ms  Vendi   4.2915  calls       0  mean overlap 2.40/50
+gaussian1024 20 3 starts
+       block    13.177 ms  Vendi  19.9546  calls    2776  mean overlap 20.00/20
+      screen     8.934 ms  Vendi  19.9546  calls      19  mean overlap 20.00/20
+      linear     5.567 ms  Vendi  19.9546  calls      19  mean overlap 20.00/20
+  stochastic     9.570 ms  Vendi  19.9439  calls    1335  mean overlap 2.33/20
+      order2     2.402 ms  Vendi  19.9550  calls       0  mean overlap 16.33/20
+gaussian1024 50 3 starts
+       block    64.086 ms  Vendi  49.4118  calls    4782  mean overlap 50.00/50
+      screen    32.779 ms  Vendi  49.4118  calls      49  mean overlap 50.00/50
+      linear    23.606 ms  Vendi  49.4118  calls      52  mean overlap 50.00/50
+  stochastic    38.794 ms  Vendi  49.3468  calls    1567  mean overlap 5.67/50
+      order2     6.225 ms  Vendi  49.4204  calls       0  mean overlap 34.67/50
+gaussian1024 100 3 starts
+       block   313.561 ms  Vendi  96.8816  calls    7300  mean overlap 100.00/100
+      screen   138.305 ms  Vendi  96.8816  calls     101  mean overlap 100.00/100
+      linear   105.066 ms  Vendi  96.8816  calls     149  mean overlap 100.00/100
+  stochastic   143.894 ms  Vendi  96.5587  calls    1809  mean overlap 10.00/100
+      order2    11.968 ms  Vendi  96.8462  calls       0  mean overlap 55.67/100
+gaussian1024 250 3 starts
+       block  2950.874 ms  Vendi 226.0294  calls   13266  mean overlap 250.00/250
+      screen  1292.069 ms  Vendi 226.0294  calls     293  mean overlap 250.00/250
+      linear  1499.227 ms  Vendi 226.0294  calls    1168  mean overlap 250.00/250
+  stochastic  1293.016 ms  Vendi 225.0943  calls    2085  mean overlap 81.00/250
+      order2    30.209 ms  Vendi 225.9908  calls       0  mean overlap 140.33/250
+Independent full Gram audit, review start 0 (36358, np.float64(4.775156180292228e-05), np.float64(-8.482444646251003e-06))

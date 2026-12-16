@@ -1,0 +1,7 @@
+reviews 50 checked 36358 candidate penalties incl. skipped, tol 1e-10; calls to fallback 0
+digits 30 checked 51678 candidate penalties incl. skipped, tol 1e-10; calls to fallback 0
+wine 40 checked 6162 candidate penalties incl. skipped, tol 1e-10; calls to fallback 2
+separation 1e-08 trials 100 intended winner 100 fallback 100
+separation 1e-12 trials 100 intended winner 100 fallback 100
+separation 1e-14 trials 100 intended winner 100 fallback 100
+separation 1e-16 trials 100 intended winner 100 fallback 100

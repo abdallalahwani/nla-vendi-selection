@@ -1,0 +1,12 @@
+reviews (711, 1536) (array([0, 1]), array([105, 606]))
+screen mean [30.82829  0.75954  0.83708] std [0.20842 0.04817 0.0455 ] screen wins 0
+logdet1 mean [30.79977  0.75339  0.83202] std [0.21868 0.02513 0.0417 ] screen wins 6
+order2 mean [30.60705  0.76536  0.84157] std [0.20097 0.02164 0.03891] screen wins 5
+facility mean [18.73822  0.76971  0.90618] std [0.51057 0.03679 0.01466] screen wins 5
+random mean [21.02375  0.7607   0.90169] std [0.491   0.09491 0.01868] screen wins 5
+digits (1797, 64) (array([0, 1, 2, 3, 4, 5, 6, 7, 8, 9]), array([178, 182, 177, 183, 181, 182, 181, 179, 174, 180]))
+screen mean [7.07832 0.82572 0.82667] std [0.06687 0.01667 0.01642] screen wins 0
+logdet1 mean [7.03202 0.81708 0.81756] std [0.06269 0.0139  0.01411] screen wins 7
+order2 mean [6.79781 0.72122 0.724  ] std [0.07355 0.0348  0.03468] screen wins 10
+facility mean [3.76083 0.92931 0.92978] std [0.06559 0.01592 0.01569] screen wins 0
+random mean [4.15517 0.82441 0.82444] std [0.16729 0.03237 0.03258] screen wins 6
